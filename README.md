@@ -23,3 +23,6 @@ Use a aba **[Discussions](../../discussions)**. No app: Settings → Sobre → *
 
 ---
 Este repositório guarda só os instaladores e as atualizações. O código do CreatorDoc é privado.
+
+## Privacidade
+Seus dados ficam no seu computador. Veja a [política de privacidade](PRIVACY.md).
