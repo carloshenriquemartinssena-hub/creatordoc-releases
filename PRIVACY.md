@@ -1,6 +1,6 @@
 # Política de privacidade do IMUNIXX
 
-Última atualização: 18 de dezembro de 2026 (versão 0.2.0)
+Última atualização: 18 de dezembro de 2026 (versão 0.3.0)
 
 O IMUNIXX é um aplicativo para Windows que organiza ideias, planejamento e
 produção de conteúdo. Ele foi feito para funcionar no seu computador, sem conta e
@@ -47,6 +47,23 @@ Como funciona:
 - **Custos são entre você e o provedor.** O provedor pode cobrar pelo uso, conforme
   o plano que você tiver lá.
 
+## Licença e teste grátis
+- **Teste grátis**: o app guarda a data em que você o abriu pela primeira vez e
+  a última data em que ele abriu. Esses dados ficam no cofre do Windows e na
+  pasta de dados do app, servem só para contar os 15 dias e não saem do seu
+  computador.
+- **Chave de licença**: ela traz o nome, o e-mail e o número do pedido da
+  compra. O app confere a chave no seu computador, sem internet. Ela fica no
+  cofre do Windows e na pasta de dados, e não é enviada para lugar nenhum.
+- **Microsoft Store**: na versão da Store, o app pergunta ao Windows se a
+  licença da Store está ativa ou em teste. Essa consulta é entre o Windows e a
+  Microsoft, e segue a política da Microsoft.
+- **Compra direta**: a compra acontece na Hotmart, na Kiwify ou na Ticto, que
+  seguem as próprias políticas. A plataforma informa ao vendedor o seu nome, o
+  seu e-mail e o pedido. Com esses dados, o vendedor gera a chave e a envia
+  por e-mail. Ele guarda esses dados para manter o registro das vendas e para
+  reenviar a chave quando você pedir.
+
 ## Redes sociais
 O app ainda não se conecta a redes sociais. Quando isso existir, será só com o
 login oficial de cada serviço, ativado por você. Esta política será atualizada
@@ -54,8 +71,10 @@ antes disso.
 
 ## Seus direitos
 Você pode exportar todos os seus dados (Settings → Exportar dados) e apagá-los a qualquer
-momento, desinstalando o app e removendo a pasta de dados. Como não guardamos
-nada sobre você, não há dados nossos a pedir ou excluir.
+momento, desinstalando o app e removendo a pasta de dados. Não guardamos nada
+sobre o que você faz no app. Se você comprou pela venda direta, o vendedor guarda
+o seu nome, o seu e-mail e o número do pedido da compra. Para pedir uma cópia
+desses dados ou a exclusão deles, responda ao e-mail em que a sua chave chegou.
 
 ## Contato
 Dúvidas: aba **Discussions** de
