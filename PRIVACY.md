@@ -1,10 +1,10 @@
 # Política de privacidade do IMUNIXX
 
-Última atualização: 19 de dezembro de 2026 (versão 0.4.0)
+Última atualização: 19 de dezembro de 2026 (versão 0.5.0)
 
-O IMUNIXX é um aplicativo para Windows que organiza ideias, planejamento e
-produção de conteúdo. Ele foi feito para funcionar no seu computador, sem conta e
-sem servidor nosso.
+O IMUNIXX é um aplicativo para Windows e Android que organiza ideias,
+planejamento, produção e distribuição de conteúdo. Ele foi feito para funcionar
+no seu aparelho, sem conta e sem servidor nosso.
 
 ## Quais dados o app guarda
 Tudo o que você escreve no app: ideias, conteúdos, roteiros, séries, revisões,
@@ -47,6 +47,25 @@ Como funciona:
 - **Custos são entre você e o provedor.** O provedor pode cobrar pelo uso, conforme
   o plano que você tiver lá.
 
+## No Android
+- Os dados ficam no armazenamento privado do app, que outros apps não leem.
+- As exportações (dados e imagens de carrossel) são gravadas em
+  **Download/IMUNIXX**, uma pasta que você e outros apps podem abrir.
+- As conexões de IA não estão disponíveis no celular, porque ainda não há um
+  cofre seguro para as chaves. Nada é enviado a provedores de IA pelo app do
+  celular.
+- O app do celular não procura atualizações sozinho: em Settings →
+  Atualizações, ele abre a página de versões no navegador.
+
+## Publisher e Creator Analytics
+- O **Publisher** prepara e confere as publicações no seu aparelho. Ao concluir,
+  ele copia o texto e abre a página oficial de envio da rede no navegador; o
+  envio é feito por você, na sua conta, e segue a política da rede. O app não
+  publica nada em seu nome.
+- O **Creator Analytics** lê só os relatórios (CSV) que você baixa das redes e
+  importa. Os números ficam no banco local, junto com os seus outros dados, e
+  podem ser removidos a qualquer momento.
+
 ## Licença e teste grátis
 - **Teste grátis**: o app guarda a data em que você o abriu pela primeira vez e
   a última data em que ele abriu. Esses dados ficam no cofre do Windows e na
@@ -65,9 +84,10 @@ Como funciona:
   reenviar a chave quando você pedir.
 
 ## Redes sociais
-O app ainda não se conecta a redes sociais. Quando isso existir, será só com o
-login oficial de cada serviço, ativado por você. Esta política será atualizada
-antes disso.
+O app ainda não se conecta às suas contas nas redes sociais (o Publisher abre a
+página oficial de envio, e o Creator Analytics lê os arquivos que você importa).
+Quando a conexão existir, será só com o login oficial de cada serviço, ativado
+por você. Esta política será atualizada antes disso.
 
 ## Seus direitos
 Você pode exportar todos os seus dados (Settings → Exportar dados) e apagá-los a qualquer
