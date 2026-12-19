@@ -10,9 +10,10 @@ vitalício custa **R$ 78,90**, em pagamento único: sem mensalidade, com todas a
 atualizações e módulos futuros inclusos. Seus dados ficam no seu computador com ou
 sem licença.
 
-- **Instalador desta página**: compre pela Hotmart, pela Kiwify ou pela Ticto
-  (links em breve). A chave de licença chega no seu e-mail assim que o pagamento é
-  confirmado. No app, cole a chave em **Settings → Licença → Tenho uma chave**, ou
+- **Instalador desta página**: compre pela
+  **[Kiwify](https://pay.kiwify.com.br/HplJUSq)** ou pela
+  **[Ticto](https://payment.ticto.app/O9623AA9E)** (Hotmart em breve). A chave de
+  licença chega no seu e-mail assim que o pagamento é confirmado. No app, cole a chave em **Settings → Licença → Tenho uma chave**, ou
   na tela que aparece no fim do teste. Não precisa de internet para ativar.
 - **Microsoft Store**: compre na página do IMUNIXX na Store, com a sua conta
   Microsoft. No app, clique em **Já comprei, verificar**.
