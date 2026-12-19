@@ -1,6 +1,6 @@
 # Política de privacidade do IMUNIXX
 
-Última atualização: 18 de dezembro de 2026 (versão 0.3.0)
+Última atualização: 19 de dezembro de 2026 (versão 0.4.0)
 
 O IMUNIXX é um aplicativo para Windows que organiza ideias, planejamento e
 produção de conteúdo. Ele foi feito para funcionar no seu computador, sem conta e
