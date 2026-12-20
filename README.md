@@ -1,8 +1,8 @@
 # IMUNIXX
 
 Organize ideias, planejamento e produção de conteúdo num só lugar.
-Tudo fica no seu computador e não precisa de conta. Para Windows 10 e 11, com
-15 dias de teste grátis.
+Tudo fica no seu aparelho e não precisa de conta. Para Windows 10 e 11 e para
+Android, com 15 dias de teste grátis.
 
 ## Comprar
 O IMUNIXX tem **15 dias de teste grátis**, com tudo liberado. Depois, o acesso
@@ -21,10 +21,25 @@ sem licença.
 A chave é pessoal: ela traz o nome e o e-mail da compra, que aparecem em Settings → Licença.
 
 ## Baixar
-Acesse **[Releases → a versão mais recente](../../releases/latest)** e, em "Assets",
-baixe o arquivo que termina em **`_x64-setup.exe`**.
+- **Windows**: acesse **[Releases → a versão mais recente](../../releases/latest)** e,
+  em "Assets", baixe o arquivo que termina em **`_x64-setup.exe`**.
+- **Android** (7.0 ou mais novo): no celular, baixe
+  **[IMUNIXX-android.apk](../../releases/latest/download/IMUNIXX-android.apk)**.
 
-## Instalar
+## Instalar no Android
+1. Abra o arquivo baixado (na notificação do download ou na pasta Downloads).
+2. O Android pede para **permitir instalar apps desta fonte** (o navegador ou o
+   gerenciador de arquivos). Permita só para esta instalação, se preferir.
+3. Se o Google Play Protect mostrar um aviso de app desconhecido, toque em
+   **Mais detalhes → Instalar mesmo assim**. O aviso aparece em apps instalados
+   fora da Play Store; não indica vírus.
+
+No celular, os dados ficam no armazenamento privado do app e as exportações vão
+para **Download/IMUNIXX**. As conexões de IA e a escolha de arquivos do aparelho
+ainda funcionam só no computador. Atualizações: baixe o arquivo novo pelo mesmo
+link e instale por cima; os dados continuam.
+
+## Instalar no Windows
 1. Abra o arquivo baixado. Não precisa ser administrador.
 2. Se o Windows mostrar **"O Windows protegeu o computador"** (SmartScreen), clique em
    **Mais informações** e depois em **Executar assim mesmo**. Esse aviso aparece em
@@ -42,4 +57,4 @@ Use a aba **[Discussions](../../discussions)**. No app: Settings → Sobre → *
 Este repositório guarda só os instaladores e as atualizações. O código do IMUNIXX é privado.
 
 ## Privacidade
-Seus dados ficam no seu computador. Veja a [política de privacidade](PRIVACY.md).
+Seus dados ficam no seu aparelho. Veja a [política de privacidade](PRIVACY.md).
