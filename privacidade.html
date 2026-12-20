@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade — IMUNIXX</title>
+<meta name="description" content="Como o IMUNIXX trata os seus dados: tudo fica no seu aparelho, sem conta e sem servidor nosso.">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121316;--line:#2e2f35;--ink:#eeeeec;--muted:#a6a8b0;--tally:#f5b83d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Instrument Sans",system-ui,sans-serif}
+a{color:var(--tally)}
+a:focus-visible{outline:3px solid var(--tally);outline-offset:3px}
+header{border-bottom:1px solid var(--line)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;align-items:center;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:20px;font-stretch:92%}
+.brand img{width:34px;height:34px}
+.brand b{color:var(--tally)}
+main.wrap{padding-top:48px;padding-bottom:72px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.1;font-stretch:88%;font-weight:650;margin:0 0 8px}
+h2{font-size:22px;font-stretch:88%;font-weight:600;margin:40px 0 10px}
+p,ul{margin:0 0 14px}
+li{margin-bottom:6px}
+code{font-size:.9em;background:#202126;padding:1px 6px;border-radius:5px}
+main>p:first-of-type{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:15px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="./" aria-label="IMUNIXX, início"><img src="img/icone.svg" alt="" width="34" height="34"><span>IMUNI<b>XX</b></span></a></div></header>
+<main class="wrap">
+<h1>Política de privacidade do IMUNIXX</h1>
+<p>Última atualização: 20 de dezembro de 2026 (sincronização entre aparelhos)</p>
+<p>O IMUNIXX é um aplicativo para Windows e Android que organiza ideias,
+planejamento, produção e distribuição de conteúdo. Ele foi feito para funcionar
+no seu aparelho, sem conta e sem servidor nosso.</p>
+<h2>Quais dados o app guarda</h2>
+<p>Tudo o que você escreve no app: ideias, conteúdos, roteiros, séries, revisões,
+experimentos, datas, metas, sessões de trabalho, perfil de criador e
+configurações. As capas que você analisa são lidas no seu computador; o app
+guarda só uma prévia pequena. Esses dados ficam <strong>somente no seu
+computador</strong>, em um banco de dados local, junto com os backups que o próprio app
+faz. Não temos acesso a eles.</p>
+<h2>O que é enviado pela internet</h2>
+<ul>
+<li><strong>Nada sobre você ou seus conteúdos, a menos que você conecte uma IA e peça,
+ou ligue a sincronização com o seu Google Drive</strong> (as duas são opcionais e
+vêm desligadas).
+O app não tem telemetria, anúncios, rastreamento nem análise de uso.</li>
+<li>A versão baixada do GitHub consulta, se você permitir, o arquivo público de
+versões no GitHub para saber se existe atualização. É um download comum: nenhum
+dado seu vai junto. A versão da Microsoft Store não faz isso; quem atualiza é a
+própria Loja.</li>
+<li>Links como &quot;Enviar sugestão&quot; abrem o seu navegador. O que você escrever lá segue
+a política do GitHub.</li>
+</ul>
+<h2>Conexões de IA (opcionais)</h2>
+<p>A IA vem desligada. Você pode conectar um provedor em <strong>Configurações → Conexões
+de IA</strong>:</p>
+<ul>
+<li><strong>OpenRouter</strong>, com login no navegador;</li>
+<li><strong>Ollama</strong>, que roda no seu próprio computador;</li>
+<li><strong>OpenAI, Anthropic ou Google Gemini</strong>, com a sua própria chave.</li>
+</ul>
+<p>Como funciona:</p>
+<ul>
+<li><strong>Só quando você clica.</strong> Nada é enviado em segundo plano.</li>
+<li><strong>Você vê o que sai.</strong> Antes de cada envio, o app mostra o que vai: por exemplo,
+o título, a descrição e o roteiro de um conteúdo e campos do seu perfil (nicho,
+público, estilo, temas a evitar). Na primeira vez para cada provedor, o app pede
+o seu consentimento, que pode ser retirado nas configurações.</li>
+<li><strong>Direto para o provedor.</strong> O pedido sai do seu computador e vai direto ao
+provedor escolhido. Nada passa por servidor nosso, que não existe. O que o
+provedor faz com o pedido segue a política de privacidade dele. Com o Ollama,
+nada sai do computador.</li>
+<li><strong>Credenciais no cofre do Windows.</strong> Chaves e logins ficam no Gerenciador de
+Credenciais do Windows, nunca no banco de dados, nos backups ou nos registros do
+app. Senhas de contas nunca são pedidas.</li>
+<li><strong>Custos são entre você e o provedor.</strong> O provedor pode cobrar pelo uso, conforme
+o plano que você tiver lá.</li>
+</ul>
+<h2>No Android</h2>
+<ul>
+<li>Os dados ficam no armazenamento privado do app, que outros apps não leem.</li>
+<li>As exportações (dados e imagens de carrossel) são gravadas em
+<strong>Download/IMUNIXX</strong>, uma pasta que você e outros apps podem abrir.</li>
+<li>As conexões de IA não estão disponíveis no celular, porque ainda não há um
+cofre seguro para as chaves. Nada é enviado a provedores de IA pelo app do
+celular.</li>
+<li>O app do celular não procura atualizações sozinho: em Settings →
+Atualizações, ele abre a página de versões no navegador.</li>
+</ul>
+<h2>Publisher e Creator Analytics</h2>
+<ul>
+<li>O <strong>Publisher</strong> prepara e confere as publicações no seu aparelho. Ao concluir,
+ele copia o texto e abre a página oficial de envio da rede no navegador; o
+envio é feito por você, na sua conta, e segue a política da rede. O app não
+publica nada em seu nome.</li>
+<li>O <strong>Creator Analytics</strong> lê só os relatórios (CSV) que você baixa das redes e
+importa. Os números ficam no banco local, junto com os seus outros dados, e
+podem ser removidos a qualquer momento.</li>
+</ul>
+<h2>Licença e teste grátis</h2>
+<ul>
+<li><strong>Teste grátis</strong>: o app guarda a data em que você o abriu pela primeira vez e
+a última data em que ele abriu. Esses dados ficam no cofre do Windows e na
+pasta de dados do app, servem só para contar os 15 dias e não saem do seu
+computador.</li>
+<li><strong>Chave de licença</strong>: ela traz o nome, o e-mail e o número do pedido da
+compra. O app confere a chave no seu computador, sem internet. Ela fica no
+cofre do Windows e na pasta de dados, e não é enviada para lugar nenhum.</li>
+<li><strong>Microsoft Store</strong>: na versão da Store, o app pergunta ao Windows se a
+licença da Store está ativa ou em teste. Essa consulta é entre o Windows e a
+Microsoft, e segue a política da Microsoft.</li>
+<li><strong>Compra direta</strong>: a compra acontece na Hotmart, na Kiwify ou na Ticto, que
+seguem as próprias políticas. A plataforma informa ao vendedor o seu nome, o
+seu e-mail e o pedido. Com esses dados, o vendedor gera a chave e a envia
+por e-mail. Ele guarda esses dados para manter o registro das vendas e para
+reenviar a chave quando você pedir.</li>
+</ul>
+<h2>Sincronização entre aparelhos (opcional)</h2>
+<p>Vem desligada. Se você ligar em <strong>Configurações → Sincronização</strong> e entrar com a
+sua conta Google, o app copia os seus dados para uma <strong>pasta oculta do IMUNIXX no
+seu próprio Google Drive</strong>, para que o celular e o computador fiquem iguais.</p>
+<ul>
+<li><strong>O que vai:</strong> ideias, conteúdos, calendário, tarefas, séries, etiquetas,
+perfil, metas, carrosséis, publicações e relatórios importados. <strong>Não vão:</strong> os
+arquivos de vídeo e imagem (só o nome e o caminho), os ajustes de cada aparelho,
+a licença e as chaves de IA.</li>
+<li><strong>Permissão pedida ao Google:</strong> só <code>drive.appdata</code>. Com ela o app enxerga apenas
+a pasta oculta que ele mesmo criou; não consegue ler, listar nem alterar nenhum
+outro arquivo do seu Drive. O app também lê o e-mail da conta, para mostrar qual
+Drive está em uso.</li>
+<li><strong>Caminho dos dados:</strong> direto do seu aparelho para a sua conta Google, pela API
+oficial do Google Drive. Não passa por nenhum servidor nosso e nós não temos
+acesso a essa pasta.</li>
+<li><strong>Login:</strong> no Windows, o acesso fica guardado no cofre do sistema (Gerenciador
+de Credenciais). No Android, quem guarda a autorização é o próprio Google Play
+Services; o app não guarda token no celular.</li>
+<li><strong>Para parar:</strong> <strong>Desconectar</strong> em Configurações desliga a sincronização e
+retira o acesso do app à sua conta. A cópia continua no seu Drive para os outros
+aparelhos; para apagá-la, abra o Google Drive no navegador, Configurações,
+Gerenciar apps, IMUNIXX, Excluir dados ocultos do app. Você também pode retirar
+o acesso em <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.</li>
+</ul>
+<p>O uso e a transferência de informações recebidas das APIs do Google seguem a
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Política de dados do usuário dos serviços de API do Google</a>,
+incluindo os requisitos de uso limitado. Os dados servem só para a
+sincronização entre os seus aparelhos: não são usados para publicidade, não são
+vendidos e não são lidos por pessoas.</p>
+<h2>Redes sociais</h2>
+<p>O app ainda não se conecta às suas contas nas redes sociais (o Publisher abre a
+página oficial de envio, e o Creator Analytics lê os arquivos que você importa).
+Quando a conexão existir, será só com o login oficial de cada serviço, ativado
+por você. Esta política será atualizada antes disso.</p>
+<h2>Seus direitos</h2>
+<p>Você pode exportar todos os seus dados (Settings → Exportar dados) e apagá-los a qualquer
+momento, desinstalando o app e removendo a pasta de dados. Não guardamos nada
+sobre o que você faz no app. Se você comprou pela venda direta, o vendedor guarda
+o seu nome, o seu e-mail e o número do pedido da compra. Para pedir uma cópia
+desses dados ou a exclusão deles, responda ao e-mail em que a sua chave chegou.</p>
+<h2>Contato</h2>
+<p>Dúvidas: aba <strong>Discussions</strong> de
+<a href="https://github.com/carloshenriquemartinssena-hub/creatordoc-releases">https://github.com/carloshenriquemartinssena-hub/creatordoc-releases</a></p>
+</main>
+<footer><div class="wrap">© 2026 IMUNIXX · <a href="./">Página inicial</a></div></footer>
+</body>
+</html>
