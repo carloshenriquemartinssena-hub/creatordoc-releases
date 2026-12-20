@@ -1,6 +1,6 @@
 # Política de privacidade do IMUNIXX
 
-Última atualização: 19 de dezembro de 2026 (versão 0.5.0)
+Última atualização: 20 de dezembro de 2026 (sincronização entre aparelhos)
 
 O IMUNIXX é um aplicativo para Windows e Android que organiza ideias,
 planejamento, produção e distribuição de conteúdo. Ele foi feito para funcionar
@@ -15,7 +15,9 @@ computador**, em um banco de dados local, junto com os backups que o próprio ap
 faz. Não temos acesso a eles.
 
 ## O que é enviado pela internet
-- **Nada sobre você ou seus conteúdos, a menos que você conecte uma IA e peça.**
+- **Nada sobre você ou seus conteúdos, a menos que você conecte uma IA e peça,
+  ou ligue a sincronização com o seu Google Drive** (as duas são opcionais e
+  vêm desligadas).
   O app não tem telemetria, anúncios, rastreamento nem análise de uso.
 - A versão baixada do GitHub consulta, se você permitir, o arquivo público de
   versões no GitHub para saber se existe atualização. É um download comum: nenhum
@@ -82,6 +84,36 @@ Como funciona:
   seu e-mail e o pedido. Com esses dados, o vendedor gera a chave e a envia
   por e-mail. Ele guarda esses dados para manter o registro das vendas e para
   reenviar a chave quando você pedir.
+
+## Sincronização entre aparelhos (opcional)
+Vem desligada. Se você ligar em **Configurações → Sincronização** e entrar com a
+sua conta Google, o app copia os seus dados para uma **pasta oculta do IMUNIXX no
+seu próprio Google Drive**, para que o celular e o computador fiquem iguais.
+- **O que vai:** ideias, conteúdos, calendário, tarefas, séries, etiquetas,
+  perfil, metas, carrosséis, publicações e relatórios importados. **Não vão:** os
+  arquivos de vídeo e imagem (só o nome e o caminho), os ajustes de cada aparelho,
+  a licença e as chaves de IA.
+- **Permissão pedida ao Google:** só `drive.appdata`. Com ela o app enxerga apenas
+  a pasta oculta que ele mesmo criou; não consegue ler, listar nem alterar nenhum
+  outro arquivo do seu Drive. O app também lê o e-mail da conta, para mostrar qual
+  Drive está em uso.
+- **Caminho dos dados:** direto do seu aparelho para a sua conta Google, pela API
+  oficial do Google Drive. Não passa por nenhum servidor nosso e nós não temos
+  acesso a essa pasta.
+- **Login:** no Windows, o acesso fica guardado no cofre do sistema (Gerenciador
+  de Credenciais). No Android, quem guarda a autorização é o próprio Google Play
+  Services; o app não guarda token no celular.
+- **Para parar:** **Desconectar** em Configurações desliga a sincronização e
+  retira o acesso do app à sua conta. A cópia continua no seu Drive para os outros
+  aparelhos; para apagá-la, abra o Google Drive no navegador, Configurações,
+  Gerenciar apps, IMUNIXX, Excluir dados ocultos do app. Você também pode retirar
+  o acesso em https://myaccount.google.com/permissions.
+
+O uso e a transferência de informações recebidas das APIs do Google seguem a
+[Política de dados do usuário dos serviços de API do Google](https://developers.google.com/terms/api-services-user-data-policy),
+incluindo os requisitos de uso limitado. Os dados servem só para a
+sincronização entre os seus aparelhos: não são usados para publicidade, não são
+vendidos e não são lidos por pessoas.
 
 ## Redes sociais
 O app ainda não se conecta às suas contas nas redes sociais (o Publisher abre a
