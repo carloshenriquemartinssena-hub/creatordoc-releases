@@ -57,4 +57,4 @@ Use a aba **[Discussions](../../discussions)**. No app: Settings → Sobre → *
 Este repositório guarda só os instaladores e as atualizações. O código do IMUNIXX é privado.
 
 ## Privacidade
-Seus dados ficam no seu aparelho. Veja a [política de privacidade](PRIVACY.md).
+Seus dados ficam no seu aparelho. Veja a [política de privacidade](PRIVACY.md) e os [termos de uso](TERMS.md).
