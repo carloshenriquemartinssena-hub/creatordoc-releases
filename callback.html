@@ -19,26 +19,25 @@ button{min-height:46px;padding:0 22px;border-radius:10px;border:0;font-weight:60
 </head>
 <body>
 <main class="card" id="box">
-  <h1>Conectando ao TikTok…</h1>
+  <h1>Conectando ao IMUNIXX…</h1>
   <p>Aguarde um instante.</p>
 </main>
 <script>
+// TikTok returns here after the login (the address registered for the IMUNIXX
+// app). The code is handed, with the same query, to the IMUNIXX that started
+// the login and waits on this computer (http://localhost:47615/callback); it
+// checks the state and exchanges the code itself. Nothing is stored or sent
+// anywhere else, and the code is useless without the app.
 (function(){
   var q=new URLSearchParams(location.search);
-  var code=q.get('code'), state=q.get('state'), err=q.get('error'), desc=q.get('error_description');
+  var code=q.get('code'), state=q.get('state'), err=q.get('error');
   var box=document.getElementById('box');
-  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-  if(err){
-    box.innerHTML='<h1>Não foi possível conectar</h1><p>'+esc(desc||err)+'</p><p>Volte ao IMUNIXX e tente de novo.</p>';
+  if(!state||(!code&&!err)){
+    box.innerHTML='<h1>IMUNIXX</h1><p>Esta página recebe o retorno do login do TikTok. Para conectar sua conta, abra o IMUNIXX no computador: Configurações → TikTok.</p>';
     return;
   }
-  if(!code){
-    box.innerHTML='<h1>IMUNIXX</h1><p>Esta página recebe o retorno do login do TikTok. Abra o IMUNIXX para conectar sua conta.</p>';
-    return;
-  }
-  box.innerHTML='<h1>Conta do TikTok conectada</h1><p>Volte ao IMUNIXX para concluir. Se ele pedir, cole o código abaixo.</p><code id="c">'+esc(code)+'</code><button id="b">Copiar código</button>';
-  document.getElementById('b').onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(code);this.textContent='Copiado';};
-  try{location.href='imunixx://oauth-callback?code='+encodeURIComponent(code)+(state?'&state='+encodeURIComponent(state):'');}catch(e){}
+  box.innerHTML='<h1>'+(err?'Voltando ao IMUNIXX…':'Conta do TikTok autorizada')+'</h1><p>Entregando a resposta ao IMUNIXX aberto neste computador.</p><p>Se nada acontecer, volte ao IMUNIXX e clique em Conectar TikTok de novo.</p>';
+  setTimeout(function(){location.replace('http://localhost:47615/callback'+location.search);},300);
 })();
 </script>
 </body>
