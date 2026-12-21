@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>IMUNIXX — conectando ao TikTok</title>
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<style>
+:root{--bg:#121316;--panel:#202126;--line:#2e2f35;--ink:#eeeeec;--muted:#a6a8b0;--tally:#f5b83d;--tally-ink:#1b1c1f}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif;padding:24px}
+.card{max-width:520px;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:36px 28px;text-align:center}
+h1{font-size:26px;margin:0 0 10px}
+p{color:var(--muted);margin:0 0 18px}
+code{display:block;word-break:break-all;background:#16171a;border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:16px;color:var(--ink)}
+button{min-height:46px;padding:0 22px;border-radius:10px;border:0;font-weight:600;background:var(--tally);color:var(--tally-ink);font-size:16px;cursor:pointer}
+</style>
+</head>
+<body>
+<main class="card" id="box">
+  <h1>Conectando ao TikTok…</h1>
+  <p>Aguarde um instante.</p>
+</main>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var code=q.get('code'), state=q.get('state'), err=q.get('error'), desc=q.get('error_description');
+  var box=document.getElementById('box');
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  if(err){
+    box.innerHTML='<h1>Não foi possível conectar</h1><p>'+esc(desc||err)+'</p><p>Volte ao IMUNIXX e tente de novo.</p>';
+    return;
+  }
+  if(!code){
+    box.innerHTML='<h1>IMUNIXX</h1><p>Esta página recebe o retorno do login do TikTok. Abra o IMUNIXX para conectar sua conta.</p>';
+    return;
+  }
+  box.innerHTML='<h1>Conta do TikTok conectada</h1><p>Volte ao IMUNIXX para concluir. Se ele pedir, cole o código abaixo.</p><code id="c">'+esc(code)+'</code><button id="b">Copiar código</button>';
+  document.getElementById('b').onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(code);this.textContent='Copiado';};
+  try{location.href='imunixx://oauth-callback?code='+encodeURIComponent(code)+(state?'&state='+encodeURIComponent(state):'');}catch(e){}
+})();
+</script>
+</body>
+</html>
