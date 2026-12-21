@@ -36,7 +36,7 @@ footer a{color:var(--muted)}
 <header><div class="wrap"><a class="brand" href="./" aria-label="IMUNIXX, início"><img src="img/icone.svg" alt="" width="34" height="34"><span>IMUNI<b>XX</b></span></a></div></header>
 <main class="wrap">
 <h1>Política de privacidade do IMUNIXX</h1>
-<p>Última atualização: 20 de dezembro de 2026 (sincronização entre aparelhos)</p>
+<p>Última atualização: 21 de dezembro de 2026 (TikTok e arquivos no celular)</p>
 <p>O IMUNIXX é um aplicativo para Windows e Android que organiza ideias,
 planejamento, produção e distribuição de conteúdo. Ele foi feito para funcionar
 no seu aparelho, sem conta e sem servidor nosso.</p>
@@ -44,14 +44,16 @@ no seu aparelho, sem conta e sem servidor nosso.</p>
 <p>Tudo o que você escreve no app: ideias, conteúdos, roteiros, séries, revisões,
 experimentos, datas, metas, sessões de trabalho, perfil de criador e
 configurações. As capas que você analisa são lidas no seu computador; o app
-guarda só uma prévia pequena. Esses dados ficam <strong>somente no seu
-computador</strong>, em um banco de dados local, junto com os backups que o próprio app
+guarda só uma prévia pequena. Dos seus vídeos e imagens, o app guarda só o
+caminho do arquivo (no computador) ou a referência que o Android dá ao arquivo
+escolhido (no celular), nunca uma cópia. Esses dados ficam <strong>somente no seu
+aparelho</strong>, em um banco de dados local, junto com os backups que o próprio app
 faz. Não temos acesso a eles.</p>
 <h2>O que é enviado pela internet</h2>
 <ul>
 <li><strong>Nada sobre você ou seus conteúdos, a menos que você conecte uma IA e peça,
-ou ligue a sincronização com o seu Google Drive</strong> (as duas são opcionais e
-vêm desligadas).
+ligue a sincronização com o seu Google Drive ou envie um vídeo ao TikTok</strong>
+(as três são opcionais e vêm desligadas).
 O app não tem telemetria, anúncios, rastreamento nem análise de uso.</li>
 <li>A versão baixada do GitHub consulta, se você permitir, o arquivo público de
 versões no GitHub para saber se existe atualização. É um download comum: nenhum
@@ -88,8 +90,19 @@ o plano que você tiver lá.</li>
 <h2>No Android</h2>
 <ul>
 <li>Os dados ficam no armazenamento privado do app, que outros apps não leem.</li>
-<li>As exportações (dados e imagens de carrossel) são gravadas em
-<strong>Download/IMUNIXX</strong>, uma pasta que você e outros apps podem abrir.</li>
+<li><strong>Arquivos que você escolhe</strong> (vídeos, imagens, capas): o seletor do Android
+dá ao app permissão de leitura só para o arquivo escolhido. O app guarda a
+referência e essa permissão, nunca uma cópia, e não lê nenhum outro arquivo
+do celular. Você pode retirar a permissão removendo o arquivo da biblioteca ou
+desinstalando o app.</li>
+<li><strong>Imagens que o app cria</strong> (slides de carrossel exportados) vão para a sua
+galeria, no álbum <strong>IMUNIXX</strong> (pasta Imagens/IMUNIXX). Exportações de dados
+vão para <strong>Download/IMUNIXX</strong>. Outros apps podem abrir essas pastas.</li>
+<li><strong>Enviar para o TikTok</strong> e <strong>Compartilhar</strong>, no celular, usam o
+compartilhamento do próprio Android: o arquivo é entregue ao app que você
+escolher (o app do TikTok, por exemplo), e o que acontece depois segue a
+política desse app. O IMUNIXX do celular não faz login no TikTok e não envia
+nada ao TikTok por conta própria.</li>
 <li>As conexões de IA não estão disponíveis no celular, porque ainda não há um
 cofre seguro para as chaves. Nada é enviado a provedores de IA pelo app do
 celular.</li>
@@ -101,7 +114,8 @@ Atualizações, ele abre a página de versões no navegador.</li>
 <li>O <strong>Publisher</strong> prepara e confere as publicações no seu aparelho. Ao concluir,
 ele copia o texto e abre a página oficial de envio da rede no navegador; o
 envio é feito por você, na sua conta, e segue a política da rede. O app não
-publica nada em seu nome.</li>
+publica nada em seu nome. Para o TikTok, ele também pode enviar o vídeo como
+rascunho (veja a seção TikTok).</li>
 <li>O <strong>Creator Analytics</strong> lê só os relatórios (CSV) que você baixa das redes e
 importa. Os números ficam no banco local, junto com os seus outros dados, e
 podem ser removidos a qualquer momento.</li>
@@ -132,7 +146,7 @@ seu próprio Google Drive</strong>, para que o celular e o computador fiquem igu
 <li><strong>O que vai:</strong> ideias, conteúdos, calendário, tarefas, séries, etiquetas,
 perfil, metas, carrosséis, publicações e relatórios importados. <strong>Não vão:</strong> os
 arquivos de vídeo e imagem (só o nome e o caminho), os ajustes de cada aparelho,
-a licença e as chaves de IA.</li>
+a licença, as chaves de IA e o acesso ao TikTok.</li>
 <li><strong>Permissão pedida ao Google:</strong> só <code>drive.appdata</code>. Com ela o app enxerga apenas
 a pasta oculta que ele mesmo criou; não consegue ler, listar nem alterar nenhum
 outro arquivo do seu Drive. O app também lê o e-mail da conta, para mostrar qual
@@ -154,21 +168,64 @@ o acesso em <a href="https://myaccount.google.com/permissions">https://myaccount
 incluindo os requisitos de uso limitado. Os dados servem só para a
 sincronização entre os seus aparelhos: não são usados para publicidade, não são
 vendidos e não são lidos por pessoas.</p>
-<h2>Redes sociais</h2>
-<p>O app ainda não se conecta às suas contas nas redes sociais (o Publisher abre a
+<h2>TikTok (opcional)</h2>
+<p>Vem desligado. No computador, em <strong>Configurações → TikTok</strong>, você pode conectar
+a sua conta do TikTok pelo login oficial do TikTok (o app nunca vê nem guarda a
+sua senha). A conexão serve para uma coisa: mandar um vídeo que você escolher,
+pelo <strong>Publisher</strong>, para a caixa de entrada do seu TikTok como rascunho.</p>
+<ul>
+<li><strong>Permissões pedidas ao TikTok:</strong> só <code>user.info.basic</code> e <code>video.upload</code>.
+<ul>
+<li><code>user.info.basic</code>: o app lê o identificador da conta, o nome de exibição e
+a foto do perfil, para mostrar qual conta está conectada. Nada mais do seu
+perfil é lido.</li>
+<li><code>video.upload</code>: o app envia ao TikTok o arquivo de vídeo que você escolheu,
+<strong>só quando você clica em Enviar rascunho</strong>, e consulta se o TikTok terminou
+de processá-lo. Antes do envio, o app mostra qual arquivo vai e para qual
+conta.</li>
+</ul>
+</li>
+<li><strong>O que o app nunca faz:</strong> publicar em seu nome (ele não pede a permissão de
+publicar), ler os seus vídeos, comentários, mensagens, seguidores ou
+estatísticas, ou enviar algo sem você pedir. O vídeo chega como rascunho;
+legenda, música, privacidade e publicação ficam com você, no app do TikTok. A
+legenda preparada no Publisher é copiada para a sua área de transferência,
+para você colar no TikTok.</li>
+<li><strong>Onde ficam os dados do TikTok:</strong> o acesso (os tokens) e o nome e a foto do
+perfil ficam no cofre do Windows (Gerenciador de Credenciais), nunca no banco
+do app, nos backups, nos registros ou na sincronização. O caminho é direto do
+seu computador para o TikTok, pela API oficial; não passa por nenhum servidor
+nosso e nós não recebemos esses dados. No login, o TikTok devolve um código
+temporário à página de retorno do site do IMUNIXX (no GitHub Pages), que só o
+repassa ao IMUNIXX aberto no seu computador; a página não guarda nem envia o
+código a lugar nenhum, e ele não serve sem o app.</li>
+<li><strong>Uso:</strong> os dados do TikTok servem só para mostrar a conta conectada e enviar
+os rascunhos que você pedir. Não são usados para publicidade, não são
+vendidos, não são compartilhados com ninguém e não são lidos por pessoas.</li>
+<li><strong>Para parar:</strong> <strong>Desconectar</strong>, em Configurações → TikTok, cancela o acesso
+no TikTok e apaga do computador tudo o que veio dele. Você também pode retirar
+o acesso pelo próprio TikTok, na lista de apps conectados à sua conta.</li>
+<li>O que você publica no TikTok segue os Termos de Serviço e a Política de
+Privacidade do TikTok.</li>
+</ul>
+<h2>Outras redes sociais</h2>
+<p>O app ainda não se conecta ao YouTube nem ao Instagram (o Publisher abre a
 página oficial de envio, e o Creator Analytics lê os arquivos que você importa).
-Quando a conexão existir, será só com o login oficial de cada serviço, ativado
-por você. Esta política será atualizada antes disso.</p>
+Quando essas conexões existirem, serão só com o login oficial de cada serviço,
+ativadas por você. Esta política será atualizada antes disso.</p>
 <h2>Seus direitos</h2>
 <p>Você pode exportar todos os seus dados (Settings → Exportar dados) e apagá-los a qualquer
-momento, desinstalando o app e removendo a pasta de dados. Não guardamos nada
+momento, desinstalando o app e removendo a pasta de dados. Os termos de uso
+estão em <a href="termos.html">TERMS.md</a> e em
+<a href="termos.html">https://carloshenriquemartinssena-hub.github.io/creatordoc-releases/termos.html</a>. Não guardamos nada
 sobre o que você faz no app. Se você comprou pela venda direta, o vendedor guarda
 o seu nome, o seu e-mail e o número do pedido da compra. Para pedir uma cópia
 desses dados ou a exclusão deles, responda ao e-mail em que a sua chave chegou.</p>
 <h2>Contato</h2>
 <p>Dúvidas: aba <strong>Discussions</strong> de
 <a href="https://github.com/carloshenriquemartinssena-hub/creatordoc-releases">https://github.com/carloshenriquemartinssena-hub/creatordoc-releases</a></p>
+
 </main>
-<footer><div class="wrap">© 2026 IMUNIXX · <a href="./">Página inicial</a></div></footer>
+<footer><div class="wrap">© 2026 IMUNIXX · <a href="./">Página inicial</a> · <a href="termos.html">Termos de uso</a> · <a href="privacidade.html">Privacidade</a></div></footer>
 </body>
 </html>
