@@ -1,6 +1,6 @@
 # Política de privacidade do IMUNIXX
 
-Última atualização: 21 de dezembro de 2026 (TikTok e arquivos no celular)
+Última atualização: 22 de dezembro de 2026 (Assistente e atualização no celular)
 
 O IMUNIXX é um aplicativo para Windows e Android que organiza ideias,
 planejamento, produção e distribuição de conteúdo. Ele foi feito para funcionar
@@ -45,6 +45,11 @@ Como funciona:
   provedor escolhido. Nada passa por servidor nosso, que não existe. O que o
   provedor faz com o pedido segue a política de privacidade dele. Com o Ollama,
   nada sai do computador.
+- **Assistente.** A conversa com a IA segue as mesmas regras: você marca o que a
+  IA pode ver (perfil, conteúdos, ideias, agenda ou um conteúdo inteiro) e o app
+  mostra tudo antes de enviar. As conversas ficam no seu aparelho (e na sua
+  sincronização, se você ligar). Quando a IA sugere criar ou mudar algo, nada é
+  aplicado sem você tocar no botão.
 - **Credenciais no cofre do Windows.** Chaves e logins ficam no Gerenciador de
   Credenciais do Windows, nunca no banco de dados, nos backups ou nos registros do
   app. Senhas de contas nunca são pedidas.
@@ -69,8 +74,11 @@ Como funciona:
 - As conexões de IA não estão disponíveis no celular, porque ainda não há um
   cofre seguro para as chaves. Nada é enviado a provedores de IA pelo app do
   celular.
-- O app do celular não procura atualizações sozinho: em Settings →
-  Atualizações, ele abre a página de versões no navegador.
+- Atualizações no celular: se você permitir, o app consulta o arquivo público de
+  versões no GitHub. Ao tocar em **Atualizar**, ele baixa o instalador (APK) da
+  nova versão do GitHub, faz um backup e abre o instalador do Android; é um
+  download comum, nenhum dado seu vai junto. O Android pede a sua permissão para
+  o IMUNIXX instalar apps.
 
 ## Publisher e Creator Analytics
 - O **Publisher** prepara e confere as publicações no seu aparelho. Ao concluir,
