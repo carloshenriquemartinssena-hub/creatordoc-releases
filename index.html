@@ -64,6 +64,15 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--tally);outline-offset
 .planet{position:absolute;right:-60px;top:-30px;width:300px;opacity:.12;pointer-events:none}
 @media(min-width:980px){.hero-grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:end}.hero-copy{padding-bottom:64px}}
 
+/* videos */
+.videos{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;margin-top:36px}
+@media(min-width:900px){.videos{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.videos figure{margin:0}
+.videos video{display:block;width:100%;height:auto;aspect-ratio:16/9;border:1px solid var(--line);border-radius:12px;background:#000}
+.videos video:focus-visible{outline:3px solid var(--tally);outline-offset:3px}
+.videos h3{margin-top:16px}
+.videos p{color:var(--muted);margin-top:6px;font-size:16px}
+
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin-top:40px;counter-reset:s;padding:0;list-style:none}
 .steps li{border-top:2px solid var(--tally);padding-top:18px}
@@ -143,6 +152,7 @@ footer a{color:var(--muted)}
  <div class="wrap">
   <a class="brand" href="#topo" aria-label="IMUNIXX, início"><img src="img/icone.svg" alt="" width="38" height="38"><span>IMUNI<b>XX</b></span></a>
   <nav class="top" aria-label="Seções">
+   <a href="#videos">Vídeos</a>
    <a href="#como-funciona">Como funciona</a>
    <a href="#novidades">Novidades</a>
    <a href="#recursos">O que tem dentro</a>
@@ -174,6 +184,23 @@ footer a{color:var(--muted)}
   <div class="shot" aria-label="Captura de tela do calendário de conteúdo do IMUNIXX">
    <div class="chrome"><i></i><i></i><i></i></div>
    <img src="img/calendario.jpg" width="1600" height="1029" alt="Calendário de dezembro com vídeos agendados para YouTube, TikTok e Instagram">
+  </div>
+ </div>
+</section>
+
+<section id="videos">
+ <div class="wrap">
+  <p class="kicker">Vídeos</p>
+  <h2>Veja o IMUNIXX em 1 minuto.</h2>
+  <div class="videos">
+   <figure>
+    <video controls playsinline preload="none" width="1920" height="1080" poster="img/video-teaser.jpg" aria-label="Menos bagunça, mais vídeo"><source src="video/imunixx-teaser.mp4" type="video/mp4"><a href="video/imunixx-teaser.mp4">Assistir ao vídeo</a></video>
+    <figcaption><h3>Menos bagunça, mais vídeo</h3><p>O resumo rápido, da ideia ao post. 58 segundos.</p></figcaption>
+   </figure>
+   <figure>
+    <video controls playsinline preload="none" width="1920" height="1080" poster="img/video-apresentacao.jpg" aria-label="Conheça o app por dentro"><source src="video/imunixx-apresentacao.mp4" type="video/mp4"><a href="video/imunixx-apresentacao.mp4">Assistir ao vídeo</a></video>
+    <figcaption><h3>Conheça o app por dentro</h3><p>As telas de verdade, uma etapa de cada vez. 56 segundos.</p></figcaption>
+   </figure>
   </div>
  </div>
 </section>
@@ -361,6 +388,9 @@ footer a{color:var(--muted)}
     a.append(name, tag);
     box.append(a);
   }
+  // Ao dar play em um vídeo, o outro pausa.
+  const videos = document.querySelectorAll(".videos video");
+  for (const v of videos) v.addEventListener("play", () => { for (const o of videos) if (o !== v) o.pause(); });
 }
 </script>
 </body>
