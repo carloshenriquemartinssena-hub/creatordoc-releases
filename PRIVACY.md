@@ -25,6 +25,13 @@ faz. Não temos acesso a eles.
   versões no GitHub para saber se existe atualização. É um download comum: nenhum
   dado seu vai junto. A versão da Microsoft Store não faz isso; quem atualiza é a
   própria Loja.
+- Ao abrir e a cada 3 horas, o app baixa deste repositório o arquivo público
+  `feed/imunixx.json`, com os destaques da Comunidade e a vitrine do mês da Loja.
+  Nenhum dado seu vai junto. Dá para desligar em Configurações → Geral.
+- **Candidatura à Comunidade** (só quando você toca em "Enviar minha
+  candidatura", depois de ver o que vai): nome, @, nicho, foto (se houver), os
+  números do mês e um código curto do aparelho vão para o canal da comunidade
+  do IMUNIXX no Discord. Nenhuma ideia, roteiro ou conteúdo seu é enviado.
 - Links como "Enviar sugestão" abrem o seu navegador. O que você escrever lá segue
   a política do GitHub.
 
