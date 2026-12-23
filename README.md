@@ -4,6 +4,13 @@ Organize ideias, planejamento e produção de conteúdo num só lugar.
 Tudo fica no seu aparelho e não precisa de conta. Para Windows 10 e 11 e para
 Android, com 15 dias de teste grátis.
 
+## Veja antes de baixar
+[![Prévia do vídeo do IMUNIXX. Toque para assistir com som](video/previa.webp)](https://carloshenriquemartinssena-hub.github.io/creatordoc-releases/#videos)
+
+**[▶ Assistir ao vídeo com som (58 segundos)](https://carloshenriquemartinssena-hub.github.io/creatordoc-releases/#videos)** · [arquivo do vídeo](video/imunixx-teaser.mp4)
+
+Gostou? Vá direto para **[Baixar](#baixar)**.
+
 ## Comprar
 O IMUNIXX tem **15 dias de teste grátis**, com tudo liberado. Depois, o acesso
 vitalício custa **R$ 78,90**, em pagamento único: sem mensalidade, com todas as
