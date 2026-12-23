@@ -125,6 +125,14 @@ details[open] summary::after{content:"–"}
 details p{color:var(--muted);padding:0 0 16px;max-width:70ch}
 .faq{max-width:820px;margin-top:28px}
 
+
+/* novidades */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:36px}
+.new{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;position:relative;overflow:hidden}
+.new.hot{background:radial-gradient(120% 140% at 100% 0%,rgba(245,184,61,.28),transparent 60%),var(--panel);border-color:rgba(245,184,61,.5)}
+.new .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--tally);margin-bottom:8px}
+.new p{color:var(--muted);margin-top:8px;font-size:16px}
+
 footer{padding:40px 0 60px;color:var(--faint);font-size:15px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
 footer a{color:var(--muted)}
@@ -136,6 +144,7 @@ footer a{color:var(--muted)}
   <a class="brand" href="#topo" aria-label="IMUNIXX, início"><img src="img/icone.svg" alt="" width="38" height="38"><span>IMUNI<b>XX</b></span></a>
   <nav class="top" aria-label="Seções">
    <a href="#como-funciona">Como funciona</a>
+   <a href="#novidades">Novidades</a>
    <a href="#recursos">O que tem dentro</a>
    <a href="#para-quem">Para quem é</a>
    <a href="#perguntas">Perguntas</a>
@@ -181,12 +190,28 @@ footer a{color:var(--muted)}
  </div>
 </section>
 
+<section class="band" id="novidades">
+ <div class="wrap">
+  <p class="kicker">Novidades</p>
+  <h2>Um app que dá vontade de abrir todo dia.</h2>
+  <p class="sub">As últimas versões trouxeram uma página inicial nova, uma loja de extras e uma comunidade para quem leva o conteúdo a sério.</p>
+  <div class="news">
+   <div class="new hot"><span class="tag">Página inicial</span><h3>Hoje</h3><p>Abre com a ideia do dia do seu nicho (vira roteiro com um toque), o melhor horário para postar, a meta da semana e a sua sequência de dias criando.</p></div>
+   <div class="new"><span class="tag">Para os stories</span><h3>Meu mês no IMUNIXX</h3><p>Seu mês num cartão no tamanho dos stories: publicações, dias criando, horas de trabalho e sequência, com a sua foto. Números reais, prontos para postar.</p></div>
+   <div class="new"><span class="tag">Comunidade</span><h3>Destaques do mês</h3><p>Todo mês os criadores mais dedicados ganham um banner no app, com foto, nome e @. Candidate-se com um toque e entre para o ranking.</p></div>
+   <div class="new"><span class="tag">Loja</span><h3>Extras opcionais</h3><p>Uma vitrine com 5 recursos novos por mês, de R$ 2,99 a R$ 14,90, pagos uma vez. Tudo o que o app já faz continua incluso na licença.</p></div>
+  </div>
+ </div>
+</section>
+
 <section id="recursos">
  <div class="wrap">
   <p class="kicker">O que tem dentro</p>
   <h2>Cada etapa do seu conteúdo tem um lugar.</h2>
   <p class="sub">Os módulos conversam entre si: a ideia vira conteúdo, o conteúdo entra no calendário e no quadro de produção, e o Preflight revisa antes de sair.</p>
   <div class="mods">
+   <div class="mod"><h3>Hoje</h3><p>A página inicial: ideia do dia, melhor horário para postar, meta da semana, sequência e ideias paradas que merecem voltar.</p></div>
+   <div class="mod"><h3>Ideias sem fim</h3><p>Sugestões de vídeo pelo seu nicho, com gancho e passo a passo, todos os dias.</p></div>
    <div class="mod"><h3>IdeaVault</h3><p>Guarde ideias com categoria, tags e etapa, e amadureça cada uma até virar conteúdo.</p></div>
    <div class="mod"><h3>Content Calendar</h3><p>Planeje o que sai e quando, por plataforma, com visão de mês, semana, dia e lista.</p></div>
    <div class="mod"><h3>Production Board</h3><p>Acompanhe cada conteúdo do roteiro à edição e à publicação, arrastando entre as etapas.</p></div>
@@ -258,7 +283,8 @@ footer a{color:var(--muted)}
    <p class="muted">Pagamento único. Sem mensalidade e sem renovação.</p>
    <ul class="incl">
     <li>Todos os módulos de hoje</li>
-    <li>Todas as atualizações e módulos futuros, sem custo extra</li>
+    <li>Todas as atualizações, sem custo extra</li>
+    <li>Extras da Loja são opcionais: compre só o que quiser</li>
     <li>Chave de licença enviada por e-mail na hora</li>
     <li>Ativação sem internet</li>
     <li>15 dias de teste grátis antes de decidir, no Windows e no Android</li>
@@ -281,10 +307,11 @@ footer a{color:var(--muted)}
   <p class="kicker">Perguntas frequentes</p>
   <h2>Antes de comprar</h2>
   <div class="faq">
-   <details><summary>Preciso pagar mensalidade?</summary><p>Não. O pagamento é único e a licença é vitalícia, com todas as atualizações e os módulos futuros incluídos.</p></details>
+   <details><summary>Preciso pagar mensalidade?</summary><p>Não. O pagamento é único e a licença é vitalícia, com todas as atualizações incluídas. A Loja tem recursos extras opcionais, pagos uma vez cada; nada do que o app já faz passa a ser cobrado.</p></details>
+   <details><summary>Como funciona a Comunidade?</summary><p>Do dia 1º ao dia 10 de cada mês você pode enviar, com um toque, um resumo do seu mês anterior (nome, @, foto e números como publicações e dias criando) para o canal da comunidade. Os criadores mais dedicados ganham destaque no app de todo mundo durante o mês. Só vai quem se candidata, e nenhum conteúdo seu sai do aparelho.</p></details>
    <details><summary>Como funciona o teste grátis?</summary><p>Ao instalar, no Windows ou no Android, você tem 15 dias com tudo liberado, sem cartão e sem cadastro. O teste conta separado em cada aparelho. Quando o teste termina, o app pede a chave de licença. Seus dados continuam guardados e a exportação continua disponível mesmo sem licença.</p></details>
    <details><summary>Funciona no Mac ou no celular?</summary><p>No Android, sim: <a href="https://github.com/carloshenriquemartinssena-hub/creatordoc-releases/releases/latest/download/IMUNIXX-android.apk">baixe o app</a> e permita a instalação quando o celular pedir. A mesma licença vale no computador e no celular. No Mac e no iPhone, ainda não.</p></details>
-   <details><summary>Precisa de internet?</summary><p>Não. O app funciona sem internet, inclusive para ativar a licença. A internet só é usada se você ligar a verificação de atualizações ou conectar uma IA.</p></details>
+   <details><summary>Precisa de internet?</summary><p>Não. O app funciona sem internet, inclusive para ativar a licença. A internet só é usada para buscar atualizações, os destaques da Comunidade e a vitrine da Loja (dá para desligar), e se você conectar uma IA ou enviar a sua candidatura.</p></details>
    <details><summary>Em quanto tempo recebo a chave?</summary><p>Assim que a plataforma confirma o pagamento, a chave é enviada para o e-mail da compra. Olhe também a caixa de spam. Se não chegar, responda o e-mail de compra ou fale pela plataforma onde comprou.</p></details>
    <details><summary>O Windows mostrou "O Windows protegeu o computador". É seguro?</summary><p>Esse aviso aparece em programas novos que ainda não têm certificado de assinatura digital. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</p></details>
    <details><summary>E se eu me arrepender?</summary><p>Compras pela internet têm 7 dias de direito de arrependimento, pelo Código de Defesa do Consumidor. Peça o reembolso na plataforma onde comprou.</p></details>

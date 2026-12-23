@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>IMUNIXX — Administração</title>
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121316;--band:#191a1e;--panel:#202126;--panel2:#26272d;--line:#2e2f35;--line2:#3a3b42;--ink:#eeeeec;--muted:#a6a8b0;--faint:#7c7e86;--tally:#f5b83d;--tally-ink:#1b1c1f;--ok:#5bb98c;--bad:#f0524a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-stretch:88%;letter-spacing:-.01em;margin:0;font-weight:650}
+h1{font-size:28px}h2{font-size:22px}h3{font-size:16px;font-weight:600}
+p{margin:0}
+a{color:var(--tally)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--band)}
+header .wrap{display:flex;align-items:center;gap:14px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;font-stretch:92%}
+.brand img{width:30px;height:30px}.brand b{color:var(--tally)}
+.who{margin-left:auto;color:var(--muted);font-size:14px;display:flex;gap:10px;align-items:center}
+main{padding:28px 0 80px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:16px}
+.muted{color:var(--muted)}.faint{color:var(--faint);font-size:13px}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 14px;border-radius:10px;border:1px solid var(--line2);background:transparent;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.btn:hover{border-color:var(--muted)}
+.btn.primary{background:var(--tally);color:var(--tally-ink);border-color:var(--tally)}
+.btn.sm{min-height:30px;padding:0 10px;font-size:13px}
+.btn:disabled{opacity:.5;cursor:default}
+input,textarea,select{width:100%;background:var(--bg);border:1px solid var(--line2);border-radius:9px;color:var(--ink);font:inherit;padding:8px 10px}
+textarea{min-height:110px;font-family:ui-monospace,Consolas,monospace;font-size:13px}
+label.f{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:22px}
+.tab{padding:8px 16px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--muted);font:inherit;font-weight:600;cursor:pointer}
+.tab[aria-selected=true]{background:var(--tally);color:var(--tally-ink);border-color:var(--tally)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+th{color:var(--faint);font-weight:500;font-size:12.5px}
+.rank{font-weight:700;color:var(--tally);width:34px}
+.creator{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:16px;border:1px solid var(--line);border-radius:14px;margin-top:12px;background:var(--panel2)}
+@media(max-width:600px){.creator{grid-template-columns:1fr}}
+.avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;background:var(--tally);display:grid;place-items:center;color:var(--tally-ink);font-weight:700;font-size:30px;border:3px solid var(--tally)}
+.cats{columns:2;column-gap:24px;margin-top:10px}
+@media(max-width:700px){.cats{columns:1}}
+.cat{break-inside:avoid;margin-bottom:14px}
+.cat h3{margin-bottom:6px}
+.item{display:flex;gap:8px;align-items:center;padding:4px 0;font-size:14px}
+.item input{width:auto}
+.item .p{margin-left:auto;color:var(--faint);font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{padding:8px 12px;border-radius:12px;background:var(--panel2);border:1px solid var(--tally);font-size:14px}
+.chip small{display:block;color:var(--faint)}
+.msg{margin-top:12px;padding:10px 12px;border-radius:10px;font-size:14px}
+.msg.ok{background:rgba(91,185,140,.12);color:var(--ok)}.msg.bad{background:rgba(240,82,74,.12);color:var(--bad)}
+.hidden{display:none!important}
+.hero{background:radial-gradient(120% 160% at 100% 0%,rgba(245,184,61,.25),transparent 60%),var(--panel)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <span class="brand"><img src="img/icone.svg" alt=""><span>IMUNI<b>XX</b> · Administração</span></span>
+ <span class="who" id="who"></span>
+</div></header>
+
+<main class="wrap">
+ <!-- Login -->
+ <section id="login" class="card hero">
+  <h1>Painel do criador do IMUNIXX</h1>
+  <p class="muted" style="margin-top:6px;max-width:70ch">Aqui você escolhe os destaques da Comunidade e os recursos que entram no sorteio mensal da Loja. Quando você toca em <b>Publicar para todos</b>, os apps recebem as mudanças sozinhos (ao abrir e a cada 3 horas), sem precisar de atualização.</p>
+  <div style="margin-top:18px;max-width:560px">
+   <label class="f" for="token">Chave de acesso do GitHub</label>
+   <input id="token" type="password" autocomplete="off" placeholder="github_pat_…">
+   <p class="faint" style="margin-top:6px">Use uma chave <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained</a> só do repositório <b>creatordoc-releases</b>, com a permissão <b>Contents: Read and write</b>. A chave fica só nesta aba: some ao fechar ou recarregar a página, e nunca é salva.</p>
+   <div class="row" style="margin-top:14px"><button class="btn primary" id="enter">Entrar</button><span id="loginMsg" class="faint"></span></div>
+  </div>
+ </section>
+
+ <!-- Panel -->
+ <section id="panel" class="hidden">
+  <div class="row" style="justify-content:space-between">
+   <div><h1>Painel do criador</h1><p class="muted" id="lastPub"></p></div>
+   <button class="btn primary" id="publish">Publicar para todos</button>
+  </div>
+  <div id="pubMsg"></div>
+  <div class="tabs" role="tablist">
+   <button class="tab" role="tab" aria-selected="true" data-tab="community">Comunidade</button>
+   <button class="tab" role="tab" aria-selected="false" data-tab="store">Loja</button>
+  </div>
+
+  <div id="tab-community">
+   <div class="card">
+    <h2>1. Candidaturas do mês</h2>
+    <p class="muted" style="margin-top:4px">Copie as mensagens de candidatura do canal do Discord (pode ser várias de uma vez) e cole aqui. O painel lê o bloco <code>imunixx</code> de cada uma, ignora repetidas do mesmo aparelho e monta o ranking por pontos.</p>
+    <textarea id="apps" placeholder="Cole aqui as mensagens do Discord…" style="margin-top:12px"></textarea>
+    <div class="row" style="margin-top:10px"><button class="btn" id="read">Montar ranking</button><button class="btn" id="top3">Usar o Top 3 nos destaques</button><span class="faint" id="readMsg"></span></div>
+    <div id="ranking"></div>
+   </div>
+
+   <div class="card">
+    <div class="row" style="justify-content:space-between">
+     <h2>2. Destaques publicados</h2>
+     <div class="row"><label class="f" for="month" style="margin:0">Mês</label><input id="month" type="month" style="width:170px"></div>
+    </div>
+    <p class="faint" style="margin-top:4px">Aparecem no app de todos, na ordem abaixo, com um banner grande. Só publique quem se candidatou (a candidatura é o consentimento). A foto da candidatura fica no Discord: salve-a e escolha aqui.</p>
+    <div id="creators"></div>
+    <div class="row" style="margin-top:12px"><button class="btn" id="addCreator">+ Adicionar criador</button><button class="btn" id="clearCreators">Tirar todos</button></div>
+   </div>
+  </div>
+
+  <div id="tab-store" class="hidden">
+   <div class="card">
+    <h2>Vitrine do mês</h2>
+    <p class="muted" style="margin-top:4px">Todo mês o app sorteia 5 recursos entre os marcados aqui (o mesmo sorteio para todo mundo), variando as categorias. Sem nada marcado, sorteia entre todos.</p>
+    <div class="row" style="margin-top:10px"><button class="btn sm" id="all">Marcar todos</button><button class="btn sm" id="none">Desmarcar todos</button><span class="faint" id="poolCount"></span></div>
+    <h3 style="margin-top:16px" id="thisLabel"></h3><div class="chips" id="thisMonth"></div>
+    <h3 style="margin-top:14px" id="nextLabel"></h3><div class="chips" id="nextMonth"></div>
+   </div>
+   <div class="card"><h2>Recursos no sorteio</h2><div class="cats" id="cats"></div></div>
+  </div>
+ </section>
+</main>
+
+<script>
+(() => {
+  const OWNER = "carloshenriquemartinssena-hub", REPO = "creatordoc-releases", PATH = "feed/imunixx.json";
+  const API = `https://api.github.com/repos/${OWNER}/${REPO}/contents/`;
+  const RAW = `https://raw.githubusercontent.com/${OWNER}/${REPO}/main/`;
+  const PLATFORMS = [["youtube", "YouTube"], ["tiktok", "TikTok"], ["instagram", "Instagram"]];
+  let token = "", sha = null, catalog = null;
+  let state = { version: 1, updatedAt: 0, community: null, store: { pool: [] } };
+  let ranking = [];
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v); } for (const k of kids) e.append(k); return e; };
+  const money = (c) => (c / 100).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+  const monthName = (m) => { const [y, mo] = m.split("-").map(Number); const s = new Date(y, mo - 1, 1).toLocaleDateString("pt-BR", { month: "long", year: "numeric" }); return s[0].toUpperCase() + s.slice(1); };
+  const today = new Date();
+  const thisMonth = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}`;
+  const addMonth = (m, d) => { const [y, mo] = m.split("-").map(Number); const t = new Date(y, mo - 1 + d, 1); return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, "0")}`; };
+  const b64 = {
+    // Chunked, so a big feed (photos) does not overflow the call stack.
+    enc: (s) => { const bytes = new TextEncoder().encode(s); let bin = ""; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000)); return btoa(bin); },
+    dec: (s) => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, "")), (c) => c.charCodeAt(0))),
+  };
+
+  async function gh(path, opts = {}) {
+    const r = await fetch(path, { ...opts, headers: { Accept: "application/vnd.github+json", Authorization: `Bearer ${token}`, "X-GitHub-Api-Version": "2022-11-28", ...(opts.headers || {}) } });
+    if (!r.ok) { const t = await r.text().catch(() => ""); const e = new Error(`${r.status}`); e.body = t; throw e; }
+    return r.json();
+  }
+
+  // ── Login ───────────────────────────────────────────────
+  $("enter").onclick = async () => {
+    token = $("token").value.trim();
+    $("token").value = "";
+    $("loginMsg").textContent = "Conferindo…";
+    try {
+      const user = await gh("https://api.github.com/user");
+      const repo = await gh(`https://api.github.com/repos/${OWNER}/${REPO}`);
+      if (!repo.permissions || !repo.permissions.push) throw new Error("sem permissão de escrita");
+      const file = await gh(`${API}${PATH}?ref=main`).catch((e) => (e.message === "404" ? null : Promise.reject(e)));
+      if (file) { sha = file.sha; state = JSON.parse(b64.dec(file.content)); }
+      state.store = state.store || { pool: [] };
+      catalog = await (await fetch(`${RAW}feed/catalog.json?ts=${Date.now()}`)).json();
+      $("who").replaceChildren(el("span", {}, `Conectado como ${user.login}`), el("button", { class: "btn sm", onclick: () => location.reload() }, "Sair"));
+      $("login").classList.add("hidden");
+      $("panel").classList.remove("hidden");
+      $("month").value = state.community?.month || addMonth(thisMonth, -1);
+      renderAll();
+    } catch (e) {
+      token = "";
+      $("loginMsg").textContent = e.message === "401" ? "Chave recusada pelo GitHub. Confira se copiou inteira." : e.message.includes("permissão") ? "Essa chave não pode escrever no creatordoc-releases. Dê a permissão Contents: Read and write." : `Não deu certo (${e.message}).`;
+    }
+  };
+  $("token").addEventListener("keydown", (e) => { if (e.key === "Enter") $("enter").click(); });
+
+  // ── Tabs ────────────────────────────────────────────────
+  for (const t of document.querySelectorAll(".tab")) t.onclick = () => {
+    for (const o of document.querySelectorAll(".tab")) o.setAttribute("aria-selected", String(o === t));
+    $("tab-community").classList.toggle("hidden", t.dataset.tab !== "community");
+    $("tab-store").classList.toggle("hidden", t.dataset.tab !== "store");
+  };
+
+  function renderAll() {
+    $("lastPub").textContent = state.updatedAt ? `Última publicação: ${new Date(state.updatedAt).toLocaleString("pt-BR")}` : "Nada publicado ainda.";
+    renderCreators(); renderStore(); renderRanking();
+  }
+
+  // ── Candidaturas ────────────────────────────────────────
+  function parseApps(text) {
+    const found = [];
+    const re = /```imunixx\s*([\s\S]*?)```/g;
+    let m;
+    while ((m = re.exec(text))) { try { found.push(JSON.parse(m[1].trim())); } catch {} }
+    if (!found.length) for (const line of text.split(/\n/)) { const t = line.trim(); if (t.startsWith("{") && t.includes('"score"')) { try { found.push(JSON.parse(t)); } catch {} } }
+    const best = new Map();
+    for (const a of found) {
+      if (!a || typeof a.score !== "number" || !a.name) continue;
+      const key = `${a.month}:${a.device || a.name}`;
+      if (!best.has(key) || best.get(key).score < a.score) best.set(key, a);
+    }
+    return [...best.values()].sort((a, b) => b.score - a.score);
+  }
+  $("read").onclick = () => {
+    ranking = parseApps($("apps").value);
+    const months = [...new Set(ranking.map((a) => a.month))];
+    $("readMsg").textContent = ranking.length ? `${ranking.length} candidatura(s)${months.length > 1 ? ` de meses diferentes: ${months.join(", ")}` : ""}.` : "Nenhuma candidatura encontrada no texto colado.";
+    if (months.length === 1) $("month").value = months[0];
+    renderRanking();
+  };
+  function fromApp(a) { return { name: a.name, photo: "", handles: { ...(a.handles || {}) }, niche: a.niche || "", reason: `${a.score} pontos: ${a.published} publicações, ${a.activeDays} dias criando e ${a.bestStreak} dias seguidos.` }; }
+  function renderRanking() {
+    if (!ranking.length) return $("ranking").replaceChildren();
+    const rows = ranking.map((a, i) => el("tr", {},
+      el("td", { class: "rank" }, `${i + 1}º`), el("td", {}, a.name), el("td", {}, String(a.score)), el("td", {}, String(a.published)), el("td", {}, String(a.activeDays)), el("td", {}, `${a.bestStreak}d`), el("td", {}, String(a.hours)),
+      el("td", {}, el("button", { class: "btn sm", onclick: () => { ensureEdition(); state.community.creators.push(fromApp(a)); renderCreators(); } }, "Destacar"))));
+    $("ranking").replaceChildren(el("table", {}, el("thead", {}, el("tr", {}, ...["", "Criador", "Pontos", "Posts", "Dias", "Seq.", "Horas", ""].map((h) => el("th", {}, h)))), el("tbody", {}, ...rows)));
+  }
+  $("top3").onclick = () => {
+    if (!ranking.length) return ($("readMsg").textContent = "Cole as candidaturas e toque em Montar ranking primeiro.");
+    ensureEdition(); state.community.creators = ranking.slice(0, 3).map(fromApp); renderCreators();
+  };
+
+  // ── Destaques ───────────────────────────────────────────
+  function ensureEdition() { if (!state.community) state.community = { month: $("month").value || addMonth(thisMonth, -1), creators: [] }; }
+  $("month").onchange = () => { ensureEdition(); state.community.month = $("month").value; };
+  $("addCreator").onclick = () => { ensureEdition(); state.community.creators.push({ name: "", photo: "", handles: {}, niche: "", reason: "" }); renderCreators(); };
+  $("clearCreators").onclick = () => { if (confirm("Tirar todos os destaques? Ao publicar, a Comunidade volta para 'em breve'.")) { state.community = null; renderCreators(); } };
+
+  function resizePhoto(file) {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.onload = () => { const side = Math.min(img.width, img.height); const c = document.createElement("canvas"); c.width = c.height = 256; const x = c.getContext("2d"); x.drawImage(img, (img.width - side) / 2, (img.height - side) / 2, side, side, 0, 0, 256, 256); resolve(c.toDataURL("image/jpeg", 0.85)); URL.revokeObjectURL(img.src); };
+      img.onerror = () => reject(new Error("imagem inválida"));
+      img.src = URL.createObjectURL(file);
+    });
+  }
+
+  function renderCreators() {
+    const list = state.community?.creators || [];
+    $("creators").replaceChildren(...(list.length ? list.map((c, i) => {
+      const initials = (c.name || "?").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0].toUpperCase()).join("") || "?";
+      const av = c.photo ? el("img", { class: "avatar", src: c.photo, alt: "" }) : el("div", { class: "avatar" }, initials);
+      const file = el("input", { type: "file", accept: "image/*", class: "hidden" });
+      file.onchange = async () => { if (file.files[0]) { c.photo = await resizePhoto(file.files[0]); renderCreators(); } };
+      const field = (label, key, ph) => { const i = el("input", { value: c[key] || "", placeholder: ph || "" }); i.oninput = () => (c[key] = i.value); return el("div", {}, el("label", { class: "f" }, label), i); };
+      const handles = PLATFORMS.map(([p, n]) => { const i = el("input", { value: c.handles?.[p] || "", placeholder: "sem @" }); i.oninput = () => { c.handles = c.handles || {}; const v = i.value.trim().replace(/^@+/, ""); if (v) c.handles[p] = v; else delete c.handles[p]; }; return el("div", {}, el("label", { class: "f" }, `@ no ${n}`), i); });
+      const move = (d) => { const j = i + d; if (j < 0 || j >= list.length) return; [list[i], list[j]] = [list[j], list[i]]; renderCreators(); };
+      return el("div", { class: "creator" },
+        el("div", {}, av, el("div", { class: "row", style: "margin-top:8px" }, el("button", { class: "btn sm", onclick: () => file.click() }, c.photo ? "Trocar foto" : "Foto"), file)),
+        el("div", {},
+          el("div", { class: "row", style: "justify-content:space-between" }, el("h3", {}, `${i + 1}º lugar`), el("div", { class: "row" }, el("button", { class: "btn sm", onclick: () => move(-1) }, "↑"), el("button", { class: "btn sm", onclick: () => move(1) }, "↓"), el("button", { class: "btn sm", onclick: () => { list.splice(i, 1); renderCreators(); } }, "Remover"))),
+          el("div", { class: "grid2", style: "margin-top:8px" }, field("Nome", "name"), field("Nicho", "niche")),
+          el("div", { class: "grid3", style: "margin-top:8px" }, ...handles),
+          el("div", { style: "margin-top:8px" }, field("Por que foi destaque (uma frase)", "reason", "Ex.: 30 dias seguidos criando e 12 vídeos publicados"))));
+    }) : [el("p", { class: "faint", style: "margin-top:12px" }, "Nenhum destaque. No app, a Comunidade aparece como “em breve”.")]));
+  }
+
+  // ── Loja ────────────────────────────────────────────────
+  // Same draw as src/services/community.ts (monthlyItems): keep identical.
+  function rng(seedText) {
+    let h = 1779033703 ^ seedText.length;
+    for (const ch of seedText) (h = Math.imul(h ^ ch.charCodeAt(0), 3432918353)), (h = (h << 13) | (h >>> 19));
+    let a = h >>> 0;
+    return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  }
+  function monthlyItems(month, pool) {
+    const ids = new Set(pool);
+    const base = pool.length ? catalog.items.filter((i) => ids.has(i.id)) : [...catalog.items];
+    const next = rng(`imunixx-${month}`);
+    const sh = [...base].sort((a, b) => a.id.localeCompare(b.id));
+    for (let i = sh.length - 1; i > 0; i--) { const j = Math.floor(next() * (i + 1)); [sh[i], sh[j]] = [sh[j], sh[i]]; }
+    const out = [], used = new Set();
+    for (const pass of [0, 1]) for (const it of sh) { if (out.length === 5) break; if (out.includes(it)) continue; if (pass === 0 && used.has(it.category) && used.size < catalog.categories.length) continue; out.push(it); used.add(it.category); }
+    return out;
+  }
+  function renderStore() {
+    const pool = state.store.pool;
+    $("poolCount").textContent = pool.length ? `${pool.length} de ${catalog.items.length} no sorteio` : `Todos os ${catalog.items.length} no sorteio`;
+    const chips = (m) => monthlyItems(m, pool).map((i) => el("div", { class: "chip" }, i.title, el("small", {}, money(i.priceCents))));
+    $("thisLabel").textContent = `Vitrine de ${monthName(thisMonth).toLowerCase()} (no ar agora)`;
+    $("nextLabel").textContent = `Vitrine de ${monthName(addMonth(thisMonth, 1)).toLowerCase()}`;
+    $("thisMonth").replaceChildren(...chips(thisMonth));
+    $("nextMonth").replaceChildren(...chips(addMonth(thisMonth, 1)));
+    $("cats").replaceChildren(...catalog.categories.map((cat) => el("div", { class: "cat" }, el("h3", {}, cat.label), ...catalog.items.filter((i) => i.category === cat.id).map((i) => {
+      const cb = el("input", { type: "checkbox" });
+      cb.checked = !pool.length || pool.includes(i.id);
+      cb.onchange = () => {
+        let p = pool.length ? [...pool] : catalog.items.map((x) => x.id);
+        p = cb.checked ? [...new Set([...p, i.id])] : p.filter((x) => x !== i.id);
+        state.store.pool = p.length === catalog.items.length ? [] : p;
+        if (p.length < 5 && p.length) alert("Com menos de 5 recursos marcados, a vitrine mostra só os marcados.");
+        renderStore();
+      };
+      return el("label", { class: "item" }, cb, el("span", {}, i.title), el("span", { class: "p" }, money(i.priceCents)));
+    }))));
+  }
+  $("all").onclick = () => { state.store.pool = []; renderStore(); };
+  $("none").onclick = () => { state.store.pool = [catalog.items[0].id]; renderStore(); };
+
+  // ── Publicar ────────────────────────────────────────────
+  $("publish").onclick = async () => {
+    const msg = $("pubMsg");
+    const list = state.community?.creators || [];
+    if (list.some((c) => !c.name.trim())) return (msg.className = "msg bad", msg.textContent = "Todo destaque precisa de nome.");
+    if (state.community && !/^\d{4}-\d{2}$/.test(state.community.month)) return (msg.className = "msg bad", msg.textContent = "Escolha o mês dos destaques.");
+    if (state.community && !list.length) state.community = null;
+    if (!confirm("Publicar para todos os apps agora?")) return;
+    $("publish").disabled = true;
+    msg.className = "msg"; msg.textContent = "Publicando…";
+    try {
+      state.version = 1; state.updatedAt = Date.now();
+      const body = { message: `Painel: destaques ${state.community ? state.community.month : "(nenhum)"} e vitrine da Loja`, content: b64.enc(JSON.stringify(state, null, 1) + "\n"), branch: "main" };
+      if (sha) body.sha = sha;
+      const res = await gh(`${API}${PATH}`, { method: "PUT", body: JSON.stringify(body) });
+      sha = res.content.sha;
+      msg.className = "msg ok"; msg.textContent = "Publicado! Os apps recebem ao abrir ou em até 3 horas (o GitHub pode levar uns 5 minutos para espalhar).";
+      renderAll();
+    } catch (e) {
+      msg.className = "msg bad";
+      msg.textContent = e.message === "409" ? "O arquivo mudou em outro lugar. Recarregue a página e publique de novo." : `Não deu para publicar (${e.message}).`;
+    } finally { $("publish").disabled = false; }
+  };
+})();
+</script>
+</body>
+</html>
