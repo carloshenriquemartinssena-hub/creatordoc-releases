@@ -1,0 +1,450 @@
+{
+ "categories": [
+  {
+   "id": "script",
+   "label": "Roteiro e gancho"
+  },
+  {
+   "id": "visual",
+   "label": "Capa e visual"
+  },
+  {
+   "id": "reach",
+   "label": "Legenda e alcance"
+  },
+  {
+   "id": "plan",
+   "label": "Planejamento"
+  },
+  {
+   "id": "growth",
+   "label": "Análise e crescimento"
+  },
+  {
+   "id": "studio",
+   "label": "Gravação e produtividade"
+  }
+ ],
+ "items": [
+  {
+   "id": "hook-lab",
+   "category": "script",
+   "title": "Laboratório de ganchos",
+   "description": "Gera 10 aberturas diferentes para o mesmo vídeo e mostra qual estilo segura mais nos primeiros 3 segundos.",
+   "priceCents": 990
+  },
+  {
+   "id": "script-90s",
+   "category": "script",
+   "title": "Roteiro de 90 segundos",
+   "description": "Transforma uma ideia em roteiro de vídeo curto com gancho, desenvolvimento e chamada final, no tempo certo.",
+   "priceCents": 790
+  },
+  {
+   "id": "storytelling",
+   "category": "script",
+   "title": "Estrutura de storytelling",
+   "description": "Monta o roteiro em começo, conflito e virada, para o público assistir até o fim.",
+   "priceCents": 1190
+  },
+  {
+   "id": "repurpose",
+   "category": "script",
+   "title": "Um vídeo, cinco formatos",
+   "description": "Reaproveita um roteiro longo em versões para Shorts, carrossel, legenda e post de texto.",
+   "priceCents": 1290
+  },
+  {
+   "id": "comment-reply",
+   "category": "script",
+   "title": "Roteiro a partir de comentários",
+   "description": "Cola um comentário do público e recebe um roteiro de vídeo-resposta pronto para gravar.",
+   "priceCents": 590
+  },
+  {
+   "id": "podcast-cuts",
+   "category": "script",
+   "title": "Pauta de podcast e cortes",
+   "description": "Organiza a pauta do episódio e marca os trechos com mais chance de virar corte.",
+   "priceCents": 1390
+  },
+  {
+   "id": "tutorial-builder",
+   "category": "script",
+   "title": "Roteiro de tutorial",
+   "description": "Passo a passo didático com avisos de erro comum, ideal para ensinar sem enrolar.",
+   "priceCents": 690
+  },
+  {
+   "id": "humor-pack",
+   "category": "script",
+   "title": "Fórmulas de humor",
+   "description": "Estruturas de esquete, expectativa x realidade e POV adaptadas ao seu nicho.",
+   "priceCents": 449
+  },
+  {
+   "id": "listicle",
+   "category": "script",
+   "title": "Vídeo em lista",
+   "description": "Roteiros no formato \"5 coisas que...\" com ordem pensada para segurar até o último item.",
+   "priceCents": 349
+  },
+  {
+   "id": "cta-bank",
+   "category": "script",
+   "title": "Banco de chamadas para ação",
+   "description": "Mais de 100 finais de vídeo que pedem seguir, comentar ou salvar sem parecer forçado.",
+   "priceCents": 299
+  },
+  {
+   "id": "thumb-studio",
+   "category": "visual",
+   "title": "Estúdio de capas",
+   "description": "Modelos de capa por nicho com área de texto, contraste e rosto no lugar certo.",
+   "priceCents": 1490
+  },
+  {
+   "id": "brand-kit",
+   "category": "visual",
+   "title": "Kit de identidade visual",
+   "description": "Define suas cores, fontes e estilo uma vez e aplica em todas as capas e carrosséis.",
+   "priceCents": 1090
+  },
+  {
+   "id": "title-on-cover",
+   "category": "visual",
+   "title": "Texto de capa que chama",
+   "description": "Sugere 3 a 5 palavras para a capa que completam o título sem repetir.",
+   "priceCents": 399
+  },
+  {
+   "id": "carousel-pro",
+   "category": "visual",
+   "title": "Carrossel profissional",
+   "description": "Mais 30 modelos de carrossel com capa, desenvolvimento e slide final de salvar.",
+   "priceCents": 940
+  },
+  {
+   "id": "safe-zones",
+   "category": "visual",
+   "title": "Zonas seguras por rede",
+   "description": "Mostra onde a interface do TikTok, Reels e Shorts cobre o seu vídeo e a sua capa.",
+   "priceCents": 330
+  },
+  {
+   "id": "frame-templates",
+   "category": "visual",
+   "title": "Molduras e destaques",
+   "description": "Molduras, setas e marcações para destacar partes da tela em vídeos e capas.",
+   "priceCents": 490
+  },
+  {
+   "id": "cover-ab",
+   "category": "visual",
+   "title": "Comparador de capas",
+   "description": "Coloca duas capas lado a lado e aponta legibilidade, contraste e foco de cada uma.",
+   "priceCents": 870
+  },
+  {
+   "id": "light-guide",
+   "category": "visual",
+   "title": "Guia de luz e cenário",
+   "description": "Checklist visual de iluminação e fundo para gravar com o que você tem em casa.",
+   "priceCents": 379
+  },
+  {
+   "id": "feed-planner",
+   "category": "visual",
+   "title": "Organizador de feed",
+   "description": "Mostra como o seu perfil vai ficar com os próximos posts, antes de publicar.",
+   "priceCents": 689
+  },
+  {
+   "id": "badge-stickers",
+   "category": "visual",
+   "title": "Selos e adesivos",
+   "description": "Selos de \"novo\", \"parte 2\", \"série\" e outros para capas e vídeos.",
+   "priceCents": 419
+  },
+  {
+   "id": "hashtag-sets",
+   "category": "reach",
+   "title": "Conjuntos de hashtags",
+   "description": "Grupos de hashtags por nicho e tamanho, para não repetir sempre as mesmas.",
+   "priceCents": 459
+  },
+  {
+   "id": "seo-youtube",
+   "category": "reach",
+   "title": "SEO para YouTube",
+   "description": "Sugere título, descrição e palavras-chave para o vídeo ser encontrado na busca.",
+   "priceCents": 1250
+  },
+  {
+   "id": "bilingual",
+   "category": "reach",
+   "title": "Legenda bilíngue",
+   "description": "Gera a versão da legenda em inglês ou espanhol para alcançar outros países.",
+   "priceCents": 800
+  },
+  {
+   "id": "caption-styles",
+   "category": "reach",
+   "title": "Estilos de legenda",
+   "description": "A mesma legenda em tom engraçado, direto, inspirador ou técnico, para escolher.",
+   "priceCents": 520
+  },
+  {
+   "id": "bio-link",
+   "category": "reach",
+   "title": "Bio que converte",
+   "description": "Escreve a sua bio e organiza o link na bio para quem chega virar seguidor.",
+   "priceCents": 640
+  },
+  {
+   "id": "first-comment",
+   "category": "reach",
+   "title": "Comentário fixado",
+   "description": "Sugere o primeiro comentário para fixar e puxar a conversa no seu post.",
+   "priceCents": 319
+  },
+  {
+   "id": "launch-pack",
+   "category": "reach",
+   "title": "Kit de lançamento",
+   "description": "Sequência de posts e stories para lançar um produto, curso ou série.",
+   "priceCents": 1480
+  },
+  {
+   "id": "keywords-niche",
+   "category": "reach",
+   "title": "Palavras do seu nicho",
+   "description": "Lista as palavras que o seu público usa para buscar, para usar em títulos e falas.",
+   "priceCents": 730
+  },
+  {
+   "id": "subtitle-pack",
+   "category": "reach",
+   "title": "Legendas na tela",
+   "description": "Estilos de legenda animada para vídeo curto, legíveis e dentro da zona segura.",
+   "priceCents": 980
+  },
+  {
+   "id": "emoji-tone",
+   "category": "reach",
+   "title": "Tom e emojis certos",
+   "description": "Ajusta a quantidade de emojis e o tom da legenda ao estilo do seu perfil.",
+   "priceCents": 579
+  },
+  {
+   "id": "calendar-30",
+   "category": "plan",
+   "title": "Calendário de 30 dias",
+   "description": "Um mês de pautas para o seu nicho, já distribuídas no calendário do app.",
+   "priceCents": 1150
+  },
+  {
+   "id": "season-map",
+   "category": "plan",
+   "title": "Mapa de datas do ano",
+   "description": "Datas comemorativas e sazonais do Brasil que combinam com o seu nicho.",
+   "priceCents": 560
+  },
+  {
+   "id": "goals-pro",
+   "category": "plan",
+   "title": "Metas avançadas",
+   "description": "Metas de seguidores, publicações e horas de gravação com acompanhamento semanal.",
+   "priceCents": 670
+  },
+  {
+   "id": "series-planner",
+   "category": "plan",
+   "title": "Planejador de séries",
+   "description": "Planeja séries de episódios com gancho entre um vídeo e outro.",
+   "priceCents": 880
+  },
+  {
+   "id": "batch-day",
+   "category": "plan",
+   "title": "Dia de gravação em lote",
+   "description": "Organiza um dia para gravar vários vídeos de uma vez, com ordem de cenário e roupa.",
+   "priceCents": 600
+  },
+  {
+   "id": "funnel",
+   "category": "plan",
+   "title": "Funil de conteúdo",
+   "description": "Equilibra posts para atrair, conectar e vender, para crescer sem só vender.",
+   "priceCents": 1340
+  },
+  {
+   "id": "challenge-30",
+   "category": "plan",
+   "title": "Desafio de 30 dias",
+   "description": "Um post por dia durante 30 dias, com pauta e lembrete diário no app.",
+   "priceCents": 750
+  },
+  {
+   "id": "collab-planner",
+   "category": "plan",
+   "title": "Planejador de collabs",
+   "description": "Organiza parcerias com outros criadores: ideia, divisão de tarefas e datas.",
+   "priceCents": 840
+  },
+  {
+   "id": "niche-finder",
+   "category": "plan",
+   "title": "Descobridor de nicho",
+   "description": "Perguntas guiadas para achar o seu nicho e os subtemas com mais espaço.",
+   "priceCents": 470
+  },
+  {
+   "id": "trend-slots",
+   "category": "plan",
+   "title": "Espaço para tendências",
+   "description": "Reserva espaços no calendário para tendências, sem bagunçar o planejamento.",
+   "priceCents": 429
+  },
+  {
+   "id": "monthly-report",
+   "category": "growth",
+   "title": "Relatório mensal em PDF",
+   "description": "Um relatório bonito do seu mês: publicações, resultados e o que melhorar.",
+   "priceCents": 1400
+  },
+  {
+   "id": "growth-curve",
+   "category": "growth",
+   "title": "Curva de crescimento",
+   "description": "Mostra se o seu ritmo de postagem está acompanhando o crescimento que você quer.",
+   "priceCents": 920
+  },
+  {
+   "id": "format-mix",
+   "category": "growth",
+   "title": "Mistura de formatos",
+   "description": "Compara os resultados dos seus vídeos curtos, longos e carrosséis importados.",
+   "priceCents": 610
+  },
+  {
+   "id": "retention-notes",
+   "category": "growth",
+   "title": "Notas de retenção",
+   "description": "Anota onde o público saiu em cada vídeo e encontra padrões entre eles.",
+   "priceCents": 1060
+  },
+  {
+   "id": "audience-persona",
+   "category": "growth",
+   "title": "Personas do público",
+   "description": "Cria perfis detalhados do seu público para testar ideias antes de gravar.",
+   "priceCents": 960
+  },
+  {
+   "id": "competitor-board",
+   "category": "growth",
+   "title": "Quadro de referências",
+   "description": "Guarda criadores de referência e o que funciona com eles, para se inspirar.",
+   "priceCents": 820
+  },
+  {
+   "id": "idea-score",
+   "category": "growth",
+   "title": "Nota da ideia",
+   "description": "Avalia a ideia antes de gravar: clareza, novidade, gancho e encaixe no nicho.",
+   "priceCents": 710
+  },
+  {
+   "id": "media-kit",
+   "category": "growth",
+   "title": "Mídia kit para marcas",
+   "description": "Monta seu mídia kit com números, público e valores para fechar publis.",
+   "priceCents": 1470
+  },
+  {
+   "id": "milestones",
+   "category": "growth",
+   "title": "Conquistas e marcos",
+   "description": "Medalhas por sequência, metas batidas e marcos do canal, para comemorar.",
+   "priceCents": 359
+  },
+  {
+   "id": "weekly-review",
+   "category": "growth",
+   "title": "Revisão da semana",
+   "description": "Toda segunda, um resumo do que deu certo e um foco para a semana nova.",
+   "priceCents": 540
+  },
+  {
+   "id": "teleprompter-pro",
+   "category": "studio",
+   "title": "Teleprompter avançado",
+   "description": "Teleprompter com controle por voz, espelhamento e marcação de pausas.",
+   "priceCents": 1200
+  },
+  {
+   "id": "shot-list",
+   "category": "studio",
+   "title": "Lista de cenas",
+   "description": "Transforma o roteiro em lista de cenas e enquadramentos para gravar sem esquecer nada.",
+   "priceCents": 630
+  },
+  {
+   "id": "script-reader",
+   "category": "studio",
+   "title": "Leitor de roteiro no celular",
+   "description": "Mostra o roteiro grande e em partes no celular enquanto você grava no outro aparelho.",
+   "priceCents": 480
+  },
+  {
+   "id": "focus-timer",
+   "category": "studio",
+   "title": "Temporizador de foco",
+   "description": "Sessões de edição e gravação cronometradas que entram sozinhas na sua produtividade.",
+   "priceCents": 339
+  },
+  {
+   "id": "edit-checklist",
+   "category": "studio",
+   "title": "Checklist de edição",
+   "description": "Lista do que revisar antes de exportar: corte, áudio, legenda, capa e música.",
+   "priceCents": 389
+  },
+  {
+   "id": "asset-packs",
+   "category": "studio",
+   "title": "Organização de arquivos",
+   "description": "Pastas e nomes padrão para brutos, edições e capas, aplicados com um toque.",
+   "priceCents": 569
+  },
+  {
+   "id": "smart-reminders",
+   "category": "studio",
+   "title": "Lembretes inteligentes",
+   "description": "Avisos no melhor horário de postar e quando um conteúdo está parado há dias.",
+   "priceCents": 499
+  },
+  {
+   "id": "publish-checklist",
+   "category": "studio",
+   "title": "Checklist de publicação",
+   "description": "Confere título, capa, legenda, hashtags e horário antes de cada post.",
+   "priceCents": 309
+  },
+  {
+   "id": "shortcuts-pro",
+   "category": "studio",
+   "title": "Atalhos avançados",
+   "description": "Atalhos de teclado personalizados para as ações que você mais usa.",
+   "priceCents": 369
+  },
+  {
+   "id": "night-mode",
+   "category": "studio",
+   "title": "Modo descanso",
+   "description": "Silencia avisos e esconde metas nos dias de folga, sem quebrar a sua sequência.",
+   "priceCents": 409
+  }
+ ]
+}
