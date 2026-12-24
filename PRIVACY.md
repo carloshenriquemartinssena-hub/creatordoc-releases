@@ -1,6 +1,6 @@
 # Política de privacidade do IMUNIXX
 
-Última atualização: 22 de dezembro de 2026 (Assistente e atualização no celular)
+Última atualização: 24 de dezembro de 2026 (IA no celular e leitura do print no aparelho)
 
 O IMUNIXX é um aplicativo para Windows e Android que organiza ideias,
 planejamento, produção e distribuição de conteúdo. Ele foi feito para funcionar
@@ -57,11 +57,22 @@ Como funciona:
   mostra tudo antes de enviar. As conversas ficam no seu aparelho (e na sua
   sincronização, se você ligar). Quando a IA sugere criar ou mudar algo, nada é
   aplicado sem você tocar no botão.
-- **Credenciais no cofre do Windows.** Chaves e logins ficam no Gerenciador de
-  Credenciais do Windows, nunca no banco de dados, nos backups ou nos registros do
-  app. Senhas de contas nunca são pedidas.
+- **Credenciais no cofre do sistema.** Chaves e logins ficam no Gerenciador de
+  Credenciais do Windows ou, no celular, cifrados pelo Android Keystore, nunca no
+  banco de dados, nos backups ou nos registros do app. Senhas de contas nunca são
+  pedidas.
+- **Sem conectar nada: "usar o app da sua IA".** Em cada botão de IA, o app pode
+  só copiar o pedido para você colar no ChatGPT, Gemini, Claude ou Copilot que já
+  usa. Nesse caso o IMUNIXX não envia nada: quem leva o pedido é você, e a
+  resposta que você cola de volta fica no app.
 - **Custos são entre você e o provedor.** O provedor pode cobrar pelo uso, conforme
   o plano que você tiver lá.
+
+## Desflopa: vídeo e prints
+O vídeo e os prints de resultados que você escolhe no Desflopa são lidos só no
+aparelho, inclusive a leitura dos números do print (OCR), que roda dentro do app.
+Eles não são enviados nem guardados: a Autópsia guarda só as medições e o que
+você digitou.
 
 ## No Android
 - Os dados ficam no armazenamento privado do app, que outros apps não leem.
@@ -78,9 +89,8 @@ Como funciona:
   escolher (o app do TikTok, por exemplo), e o que acontece depois segue a
   política desse app. O IMUNIXX do celular não faz login no TikTok e não envia
   nada ao TikTok por conta própria.
-- As conexões de IA não estão disponíveis no celular, porque ainda não há um
-  cofre seguro para as chaves. Nada é enviado a provedores de IA pelo app do
-  celular.
+- As conexões de IA funcionam como no computador; as chaves ficam cifradas pelo
+  Android Keystore. O Ollama não aparece no celular.
 - Atualizações no celular: se você permitir, o app consulta o arquivo público de
   versões no GitHub. Ao tocar em **Atualizar**, ele baixa o instalador (APK) da
   nova versão do GitHub, faz um backup e abre o instalador do Android; é um
