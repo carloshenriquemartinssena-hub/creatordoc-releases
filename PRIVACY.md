@@ -1,6 +1,6 @@
 # Política de privacidade do IMUNIXX
 
-Última atualização: 24 de dezembro de 2026 (IA no celular e leitura do print no aparelho)
+Última atualização: 25 de dezembro de 2026 (preferências e arquivos na sincronização)
 
 O IMUNIXX é um aplicativo para Windows e Android que organiza ideias,
 planejamento, produção e distribuição de conteúdo. Ele foi feito para funcionar
@@ -129,9 +129,21 @@ Vem desligada. Se você ligar em **Configurações → Sincronização** e entra
 sua conta Google, o app copia os seus dados para uma **pasta oculta do IMUNIXX no
 seu próprio Google Drive**, para que o celular e o computador fiquem iguais.
 - **O que vai:** ideias, conteúdos, calendário, tarefas, séries, etiquetas,
-  perfil, metas, carrosséis, publicações e relatórios importados. **Não vão:** os
-  arquivos de vídeo e imagem (só o nome e o caminho), os ajustes de cada aparelho,
-  a licença, as chaves de IA e o acesso ao TikTok.
+  perfil (com a foto), metas, carrosséis, publicações, relatórios importados,
+  autópsias do Desflopa, conversas do Assistente e as suas preferências (início da
+  semana, ferramentas do menu, lista de desejos da Loja, avisos dispensados e os
+  consentimentos que você deu). Quando os dois aparelhos mudam a mesma coisa, o app
+  junta as duas versões no próprio aparelho e guarda a outra em "Diferenças"; nada
+  sai para outro lugar por isso.
+- **Arquivos (só se você ligar):** com **Levar também os arquivos** ligado, os
+  vídeos e imagens que você usou no app (até 500 MB cada) vão para a mesma pasta
+  oculta, no espaço da sua conta Google, e o outro aparelho os baixa para
+  Documentos/IMUNIXX (computador) ou Download/IMUNIXX (celular). No celular isso
+  só acontece no Wi-Fi. Um arquivo que você deixa de usar no app sai da pasta; as
+  cópias baixadas nunca são apagadas pelo app.
+- **Não vão:** os arquivos (enquanto a opção acima estiver desligada; vai só o
+  nome e o caminho), os ajustes de cada aparelho (tema, notificações), a licença,
+  as chaves de IA e o acesso ao TikTok.
 - **Permissão pedida ao Google:** só `drive.appdata`. Com ela o app enxerga apenas
   a pasta oculta que ele mesmo criou; não consegue ler, listar nem alterar nenhum
   outro arquivo do seu Drive. O app também lê o e-mail da conta, para mostrar qual
